@@ -130,3 +130,5 @@ button:focus-visible,
     .content p br{display: none;}
     button{width: min(200px, 85vw);margin: 10px;}
 }
+
+.navbar,.content{box-sizing:border-box;}
